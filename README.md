@@ -78,7 +78,7 @@ python scripts/scan_seeds.py --map longnight --difficulty hard --seed-start 1 --
 
 - 交付范围：本包已建成的源码/工具/测试/文档、3 条 v0.2.0 hard 轨迹、1 条 v0.1.0 缺陷复现、评审、校验证据；范围内 1 轮客观缺陷/格式修订（不扩规则、不增地图/塔/轨迹数量）。
 - 依赖：Python 3.10+（实测 3.14.0）、Pillow ≥ 10.1（实测 12.1.1，MIT-CMU）、Git（仅溯源）、FFmpeg 8.0.1（仅录制/视频校验）、Tkinter 8.6（人工前端，随 CPython）。无网络、数据库、付费素材、云服务、GPU 依赖。
-- 边界：自动玩家不是真人；没有音频/配音/字幕/过场；没有真人难度校准或"最优策略"声称；渲染/视频像素哈希在 Python 3.14.0 + Pillow 12.1.1 + Windows 11 + FFmpeg 8.0.1 下记录，换环境先用 `--no-render --no-video`；没有跨平台/Linux/macOS 渲染哈希复验；未做 >2,200 tick 长稳、故障注入或安全测试；未验证人类通关率。完整边界见 `docs/PLAYTEST.md` §6 与 `docs/DESIGN.md` §8。
+- 边界：自动玩家不是真人；没有音频/配音/字幕/过场；没有真人难度校准或"最优策略"声称；渲染/视频像素哈希在 Python 3.14.0 + Pillow 12.1.1 + Windows 11 + FFmpeg 8.0.1 下记录，换环境先用 `--no-render --no-video`；没有跨平台/Linux/macOS 渲染哈希复验；未做 >2,200 tick 长稳、故障注入或安全测试；未验证人类通关率。Tk 人工前端通过 `--selftest`（建造 + 6 tick + 图像回调）验证可启动/可推进，未做完整人工通关、多分辨率或多语言实测。完整边界见 `docs/PLAYTEST.md` §6 与 `docs/DESIGN.md` §8。
 - 版本历史：`v0.1.0`（含两个规则缺陷的基线）、`v0.2.0`（修复 + 校验/测试/前端/文档）；`docs/CHANGELOG.md`。
 
 ## 6. 目录
