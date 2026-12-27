@@ -53,7 +53,6 @@ def environment() -> dict:
         "git_head": git_head,
         "git_head_tags": [t for t in git_tags.splitlines() if t.strip()],
         "git_log": git_log.splitlines(),
-        "cwd": str(ROOT),
     }
 
 

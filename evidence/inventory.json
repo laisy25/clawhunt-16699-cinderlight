@@ -1,0 +1,35 @@
+{
+  "generated_utc": "2026-12-27T21:56:08Z",
+  "source": {
+    "files": 5,
+    "lines": 1912
+  },
+  "scripts": {
+    "files": 6,
+    "lines": 1433
+  },
+  "tests": {
+    "files": 2,
+    "lines": 706
+  },
+  "trajectories": {
+    "dirs": 4,
+    "files": 175,
+    "bytes": 60369634,
+    "video_bytes": 33899920
+  },
+  "map_count": 3,
+  "waves_per_map": 12,
+  "tower_types": 5,
+  "tower_levels": 3,
+  "enemy_types": 7,
+  "difficulties": [
+    "normal",
+    "hard",
+    "nightmare"
+  ],
+  "rules_versions": [
+    "0.1.0",
+    "0.2.0"
+  ]
+}

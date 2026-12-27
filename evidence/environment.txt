@@ -1,0 +1,15 @@
+Cinderlight deliverable environment
+generated_utc: 2026-12-27T21:56:08Z
+platform: Windows-11-10.0.26300-SP0
+python: 3.14.0 (tags/v3.14.0:ebf955d, Oct  7 2025, 10:15:03) [MSC v.1944 64 bit (AMD64)]
+pillow: 12.1.1
+ffmpeg: ffmpeg version 8.0.1-full_build-www.gyan.dev Copyright (c) 2000-2025 the FFmpeg developers
+git: git version 2.56.1.windows.1
+git_head: 0e3d69cba8285f3cc3453a42caefd838c68c6245
+git_tags_at_head: v0.2.0
+git_log:
+0e3d69c (HEAD -> main, tag: v0.2.0) v0.2.0: fix BUG-001 slow stacking and BUG-002 splash armor; add verifier, tests, Tk front-end, scanner, docs and licenses
+a33e3c8 (tag: v0.1.0) v0.1.0: Cinderlight baseline (deterministic engine, bot, renderer, lossless recorder; known BUG-001 slow stacking and BUG-002 splash armor)
+
+code_lines: src=1912 in 5 files; scripts=1433 in 6 files; tests=706 in 2 files
+trajectories: 4 dirs, 175 files, 60369634 bytes, videos 33899920 bytes

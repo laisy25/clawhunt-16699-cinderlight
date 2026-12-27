@@ -51,6 +51,7 @@ def main(argv=None) -> int:
             "difficulty": game["difficulty"],
             "seed": game["seed"],
             "outcome": result["outcome"],
+            "wave": result["wave"],
             "ticks": result["ticks"],
             "duration_ms": result["duration_ms"],
             "wall_duration_ms": result["wall_duration_ms"],
@@ -101,10 +102,14 @@ def main(argv=None) -> int:
     for row in rows:
         print("%-34s %-4s %-7s %-8s %-5s %-5s %-4s %-6s %-8s %-8s %s" % (
             row["run_id"], row["version"], "defect" if row["material_role"] == "defect_reproduction" else "full",
-            row["map_id"], row["outcome"], "", row["lives"], row["ticks"], row["frames"],
+            row["map_id"], row["outcome"], row["wave"], row["lives"], row["ticks"], row["frames"],
             row["stacked_slow_events"], row["splash_armor_ignoring_hits"]))
     print("TOTALS %s" % (json.dumps(totals, ensure_ascii=False, sort_keys=True),))
-    print("wrote %s" % (out_path,))
+    try:
+        shown = out_path.resolve().relative_to(ROOT).as_posix()
+    except ValueError:
+        shown = out_path.name
+    print("wrote %s" % (shown,))
     return 0
 
 

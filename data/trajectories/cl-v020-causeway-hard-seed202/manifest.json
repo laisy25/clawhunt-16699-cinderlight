@@ -1,0 +1,2792 @@
+{
+  "schema": "clawhunt.playtrajectory/1",
+  "material_type": "singleplayer_playthrough_trajectory",
+  "run_id": "cl-v020-causeway-hard-seed202",
+  "scenario": "causeway:hard:seed202",
+  "created_utc": "2026-12-27T21:42:36.533Z",
+  "ended_utc": "2026-12-27T21:45:40.184Z",
+  "game": {
+    "id": "cinderlight",
+    "title": "Cinderlight",
+    "genre": "singleplayer_tower_defense",
+    "mode": "single_player",
+    "difficulty": "hard",
+    "version": "0.2.0",
+    "git_commit": "0e3d69cba8285f3cc3453a42caefd838c68c6245",
+    "git_tag": "v0.2.0",
+    "git_branch": "main",
+    "git_dirty": false,
+    "renderer": "renderer-1",
+    "rules": {
+      "schema": "cinderlight.rules/1",
+      "version": "0.2.0",
+      "game": {
+        "id": "cinderlight",
+        "title": "Cinderlight",
+        "genre": "singleplayer_tower_defense",
+        "mode": "single_player",
+        "difficulty_label": "hard"
+      },
+      "tick_rate_hz": 10,
+      "frame_every_n_ticks": 1,
+      "canvas": {
+        "width": 1024,
+        "height": 576
+      },
+      "grid": {
+        "width": 16,
+        "height": 9,
+        "cell": 48,
+        "origin_x": 20,
+        "origin_y": 78
+      },
+      "difficulty": {
+        "normal": {
+          "hp_mult": 1.0,
+          "speed_mult": 1.0,
+          "start_gold": 240,
+          "lives": 20
+        },
+        "hard": {
+          "hp_mult": 1.35,
+          "speed_mult": 1.1,
+          "start_gold": 200,
+          "lives": 12
+        },
+        "nightmare": {
+          "hp_mult": 1.75,
+          "speed_mult": 1.2,
+          "start_gold": 160,
+          "lives": 8
+        }
+      },
+      "economy": {
+        "first_prep_ticks": 30,
+        "prep_ticks": 30,
+        "early_bonus_divisor": 4,
+        "wave_hp_growth": 0.045,
+        "wave_speed_growth": 0.012,
+        "wave_clear_base": 30,
+        "wave_clear_per_wave": 6,
+        "max_towers": 40,
+        "sell_refund_pct": 60,
+        "jitter": {
+          "hp": 0.08,
+          "speed": 0.04
+        },
+        "strike": {
+          "damage": 130,
+          "radius": 1.6,
+          "cooldown_ticks": 200
+        }
+      },
+      "towers": {
+        "arc": {
+          "name": "Arc Coil",
+          "tag": "A",
+          "color": [
+            92,
+            214,
+            255
+          ],
+          "blurb": "Fast single-target lightning. Hits ground and air.",
+          "cost": 55,
+          "upgrade_costs": [
+            50,
+            85
+          ],
+          "damage": [
+            7,
+            12,
+            19
+          ],
+          "interval_ticks": [
+            5,
+            4,
+            3
+          ],
+          "range": [
+            2.6,
+            2.9,
+            3.2
+          ],
+          "targets": "both",
+          "armor_pierce": false,
+          "splash": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "slow": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "aura": false
+        },
+        "frost": {
+          "name": "Frost Spire",
+          "tag": "F",
+          "color": [
+            132,
+            196,
+            255
+          ],
+          "blurb": "Low damage, slows the target. Hits ground and air.",
+          "cost": 75,
+          "upgrade_costs": [
+            65,
+            105
+          ],
+          "damage": [
+            3,
+            5,
+            8
+          ],
+          "interval_ticks": [
+            8,
+            7,
+            6
+          ],
+          "range": [
+            2.2,
+            2.4,
+            2.6
+          ],
+          "targets": "both",
+          "armor_pierce": false,
+          "splash": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "slow": [
+            0.25,
+            0.35,
+            0.45
+          ],
+          "aura": false,
+          "slow_duration_ticks": 15
+        },
+        "mortar": {
+          "name": "Mortar",
+          "tag": "M",
+          "color": [
+            255,
+            168,
+            92
+          ],
+          "blurb": "Slow splash shells. Ground only.",
+          "cost": 105,
+          "upgrade_costs": [
+            95,
+            155
+          ],
+          "damage": [
+            28,
+            46,
+            74
+          ],
+          "interval_ticks": [
+            16,
+            15,
+            14
+          ],
+          "range": [
+            4.2,
+            4.5,
+            4.8
+          ],
+          "targets": "ground",
+          "armor_pierce": false,
+          "splash": [
+            1.1,
+            1.25,
+            1.4
+          ],
+          "slow": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "aura": false
+        },
+        "rail": {
+          "name": "Rail Lance",
+          "tag": "R",
+          "color": [
+            196,
+            140,
+            255
+          ],
+          "blurb": "Long range, high damage, ignores armor. Hits ground and air.",
+          "cost": 130,
+          "upgrade_costs": [
+            120,
+            195
+          ],
+          "damage": [
+            45,
+            78,
+            130
+          ],
+          "interval_ticks": [
+            20,
+            18,
+            16
+          ],
+          "range": [
+            5.0,
+            5.4,
+            5.8
+          ],
+          "targets": "both",
+          "armor_pierce": true,
+          "splash": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "slow": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "aura": false
+        },
+        "vent": {
+          "name": "Cinder Vent",
+          "tag": "V",
+          "color": [
+            255,
+            104,
+            96
+          ],
+          "blurb": "Short aura that burns every ground enemy in range.",
+          "cost": 85,
+          "upgrade_costs": [
+            75,
+            125
+          ],
+          "damage": [
+            2,
+            3,
+            5
+          ],
+          "interval_ticks": [
+            1,
+            1,
+            1
+          ],
+          "range": [
+            1.9,
+            2.1,
+            2.3
+          ],
+          "targets": "ground",
+          "armor_pierce": false,
+          "splash": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "slow": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "aura": true
+        }
+      },
+      "enemies": {
+        "crawler": {
+          "name": "Crawler",
+          "hp": 32,
+          "speed": 1.45,
+          "armor": 0,
+          "air": false,
+          "leak": 1,
+          "gold": 3,
+          "score": 1,
+          "slow_resist": 0.0,
+          "color": [
+            138,
+            222,
+            126
+          ]
+        },
+        "runner": {
+          "name": "Runner",
+          "hp": 22,
+          "speed": 2.35,
+          "armor": 0,
+          "air": false,
+          "leak": 1,
+          "gold": 3,
+          "score": 1,
+          "slow_resist": 0.0,
+          "color": [
+            255,
+            226,
+            104
+          ]
+        },
+        "brute": {
+          "name": "Brute",
+          "hp": 145,
+          "speed": 0.95,
+          "armor": 3,
+          "air": false,
+          "leak": 2,
+          "gold": 8,
+          "score": 3,
+          "slow_resist": 0.0,
+          "color": [
+            242,
+            118,
+            118
+          ]
+        },
+        "wisp": {
+          "name": "Wisp",
+          "hp": 42,
+          "speed": 1.7,
+          "armor": 0,
+          "air": true,
+          "leak": 1,
+          "gold": 5,
+          "score": 2,
+          "slow_resist": 0.0,
+          "color": [
+            132,
+            240,
+            232
+          ]
+        },
+        "splitter": {
+          "name": "Splitter",
+          "hp": 78,
+          "speed": 1.15,
+          "armor": 1,
+          "air": false,
+          "leak": 1,
+          "gold": 6,
+          "score": 2,
+          "slow_resist": 0.0,
+          "color": [
+            206,
+            148,
+            255
+          ],
+          "split_into": "shard",
+          "split_count": 2
+        },
+        "shard": {
+          "name": "Shard",
+          "hp": 18,
+          "speed": 2.0,
+          "armor": 0,
+          "air": false,
+          "leak": 1,
+          "gold": 2,
+          "score": 1,
+          "slow_resist": 0.0,
+          "color": [
+            255,
+            168,
+            220
+          ]
+        },
+        "colossus": {
+          "name": "Colossus",
+          "hp": 1100,
+          "speed": 0.52,
+          "armor": 4,
+          "air": false,
+          "leak": 10,
+          "gold": 80,
+          "score": 20,
+          "slow_resist": 0.5,
+          "color": [
+            255,
+            146,
+            64
+          ],
+          "enrage_at": 0.5,
+          "enrage_speed": 1.3
+        }
+      },
+      "maps": {
+        "ashgate": {
+          "title": "Ashgate Pass",
+          "blurb": "A short S-bend; the classic first stand.",
+          "hp_mult": 1.0,
+          "speed_mult": 1.0,
+          "path": [
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              2
+            ],
+            [
+              4,
+              2
+            ],
+            [
+              5,
+              2
+            ],
+            [
+              5,
+              3
+            ],
+            [
+              5,
+              4
+            ],
+            [
+              5,
+              5
+            ],
+            [
+              6,
+              5
+            ],
+            [
+              7,
+              5
+            ],
+            [
+              8,
+              5
+            ],
+            [
+              8,
+              4
+            ],
+            [
+              8,
+              3
+            ],
+            [
+              8,
+              2
+            ],
+            [
+              9,
+              2
+            ],
+            [
+              10,
+              2
+            ],
+            [
+              11,
+              2
+            ],
+            [
+              11,
+              3
+            ],
+            [
+              11,
+              4
+            ],
+            [
+              11,
+              5
+            ],
+            [
+              11,
+              6
+            ],
+            [
+              12,
+              6
+            ],
+            [
+              13,
+              6
+            ],
+            [
+              14,
+              6
+            ],
+            [
+              15,
+              6
+            ]
+          ],
+          "waves": [
+            [
+              {
+                "tick": 0,
+                "type": "crawler"
+              },
+              {
+                "tick": 8,
+                "type": "crawler"
+              },
+              {
+                "tick": 16,
+                "type": "crawler"
+              },
+              {
+                "tick": 24,
+                "type": "crawler"
+              },
+              {
+                "tick": 32,
+                "type": "crawler"
+              }
+            ],
+            [
+              {
+                "tick": 0,
+                "type": "crawler"
+              },
+              {
+                "tick": 7,
+                "type": "crawler"
+              },
+              {
+                "tick": 14,
+                "type": "crawler"
+              },
+              {
+                "tick": 20,
+                "type": "runner"
+              },
+              {
+                "tick": 21,
+                "type": "crawler"
+              },
+              {
+                "tick": 26,
+                "type": "runner"
+              },
+              {
+                "tick": 28,
+                "type": "crawler"
+              },
+              {
+                "tick": 35,
+                "type": "crawler"
+              }
+            ],
+            [
+              {
+                "tick": 0,
+                "type": "runner"
+              },
+              {
+                "tick": 6,
+                "type": "runner"
+              },
+              {
+                "tick": 12,
+                "type": "runner"
+              },
+              {
+                "tick": 18,
+                "type": "runner"
+              },
+              {
+                "tick": 18,
+                "type": "crawler"
+              },
+              {
+                "tick": 24,
+                "type": "runner"
+              },
+              {
+                "tick": 26,
+                "type": "crawler"
+              },
+              {
+                "tick": 34,
+                "type": "crawler"
+              },
+              {
+                "tick": 42,
+                "type": "crawler"
+              }
+            ],
+            [
+              {
+                "tick": 0,
+                "type": "crawler"
+              },
+              {
+                "tick": 7,
+                "type": "crawler"
+              },
+              {
+                "tick": 14,
+                "type": "crawler"
+              },
+              {
+                "tick": 21,
+                "type": "crawler"
+              },
+              {
+                "tick": 25,
+                "type": "wisp"
+              },
+              {
+                "tick": 28,
+                "type": "crawler"
+              },
+              {
+                "tick": 34,
+                "type": "wisp"
+              },
+              {
+                "tick": 43,
+                "type": "wisp"
+              }
+            ],
+            [
+              {
+                "tick": 0,
+                "type": "brute"
+              },
+              {
+                "tick": 12,
+                "type": "brute"
+              },
+              {
+                "tick": 20,
+                "type": "crawler"
+              },
+              {
+                "tick": 27,
+                "type": "crawler"
+              },
+              {
+                "tick": 34,
+                "type": "crawler"
+              },
+              {
+                "tick": 41,
+                "type": "crawler"
+              },
+              {
+                "tick": 48,
+                "type": "crawler"
+              }
+            ],
+            [
+              {
+                "tick": 0,
+                "type": "runner"
+              },
+              {
+                "tick": 5,
+                "type": "runner"
+              },
+              {
+                "tick": 10,
+                "type": "runner"
+              },
+              {
+                "tick": 15,
+                "type": "runner"
+              },
+              {
+                "tick": 20,
+                "type": "runner"
+              },
+              {
+                "tick": 22,
+                "type": "wisp"
+              },
+              {
+                "tick": 25,
+                "type": "runner"
+              },
+              {
+                "tick": 30,
+                "type": "wisp"
+              },
+              {
+                "tick": 38,
+                "type": "wisp"
+              },
+              {
+                "tick": 46,
+                "type": "wisp"
+              }
+            ],
+            [
+              {
+                "tick": 0,
+                "type": "splitter"
+              },
+              {
+                "tick": 10,
+                "type": "splitter"
+              },
+              {
+                "tick": 20,
+                "type": "splitter"
+              },
+              {
+                "tick": 28,
+                "type": "crawler"
+              },
+              {
+                "tick": 34,
+                "type": "crawler"
+              },
+              {
+                "tick": 40,
+                "type": "crawler"
+              },
+              {
+                "tick": 46,
+                "type": "crawler"
+              },
+              {
+                "tick": 52,
+                "type": "crawler"
+              },
+              {
+                "tick": 58,
+                "type": "crawler"
+              }
+            ],
+            [
+              {
+                "tick": 0,
+                "type": "brute"
+              },
+              {
+                "tick": 10,
+                "type": "brute"
+              },
+              {
+                "tick": 20,
+                "type": "brute"
+              },
+              {
+                "tick": 20,
+                "type": "wisp"
+              },
+              {
+                "tick": 28,
+                "type": "wisp"
+              },
+              {
+                "tick": 36,
+                "type": "wisp"
+              },
+              {
+                "tick": 40,
+                "type": "runner"
+              },
+              {
+                "tick": 44,
+                "type": "wisp"
+              },
+              {
+                "tick": 46,
+                "type": "runner"
+              },
+              {
+                "tick": 52,
+                "type": "runner"
+              },
+              {
+                "tick": 58,
+                "type": "runner"
+              }
+            ],
+            [
+              {
+                "tick": 0,
+                "type": "splitter"
+              },
+              {
+                "tick": 9,
+                "type": "splitter"
+              },
+              {
+                "tick": 18,
+                "type": "splitter"
+              },
+              {
+                "tick": 27,
+                "type": "splitter"
+              },
+              {
+                "tick": 30,
+                "type": "runner"
+              },
+              {
+                "tick": 35,
+                "type": "runner"
+              },
+              {
+                "tick": 40,
+                "type": "runner"
+              },
+              {
+                "tick": 45,
+                "type": "runner"
+              },
+              {
+                "tick": 50,
+                "type": "runner"
+              },
+              {
+                "tick": 55,
+                "type": "runner"
+              }
+            ],
+            [
+              {
+                "tick": 0,
+                "type": "brute"
+              },
+              {
+                "tick": 9,
+                "type": "brute"
+              },
+              {
+                "tick": 18,
+                "type": "brute"
+              },
+              {
+                "tick": 24,
+                "type": "wisp"
+              },
+              {
+                "tick": 27,
+                "type": "brute"
+              },
+              {
+                "tick": 31,
+                "type": "wisp"
+              },
+              {
+                "tick": 38,
+                "type": "wisp"
+              },
+              {
+                "tick": 45,
+                "type": "wisp"
+              },
+              {
+                "tick": 46,
+                "type": "crawler"
+              },
+              {
+                "tick": 52,
+                "type": "wisp"
+              },
+              {
+                "tick": 52,
+                "type": "crawler"
+              },
+              {
+                "tick": 58,
+                "type": "crawler"
+              },
+              {
+                "tick": 64,
+                "type": "crawler"
+              },
+              {
+                "tick": 70,
+                "type": "crawler"
+              },
+              {
+                "tick": 76,
+                "type": "crawler"
+              }
+            ],
+            [
+              {
+                "tick": 0,
+                "type": "splitter"
+              },
+              {
+                "tick": 8,
+                "type": "splitter"
+              },
+              {
+                "tick": 16,
+                "type": "splitter"
+              },
+              {
+                "tick": 24,
+                "type": "splitter"
+              },
+              {
+                "tick": 26,
+                "type": "brute"
+              },
+              {
+                "tick": 32,
+                "type": "splitter"
+              },
+              {
+                "tick": 36,
+                "type": "brute"
+              },
+              {
+                "tick": 46,
+                "type": "brute"
+              },
+              {
+                "tick": 48,
+                "type": "runner"
+              },
+              {
+                "tick": 53,
+                "type": "runner"
+              },
+              {
+                "tick": 58,
+                "type": "runner"
+              },
+              {
+                "tick": 63,
+                "type": "runner"
+              },
+              {
+                "tick": 68,
+                "type": "runner"
+              },
+              {
+                "tick": 73,
+                "type": "runner"
+              }
+            ],
+            [
+              {
+                "tick": 0,
+                "type": "colossus"
+              },
+              {
+                "tick": 20,
+                "type": "crawler"
+              },
+              {
+                "tick": 27,
+                "type": "crawler"
+              },
+              {
+                "tick": 34,
+                "type": "crawler"
+              },
+              {
+                "tick": 41,
+                "type": "crawler"
+              },
+              {
+                "tick": 48,
+                "type": "crawler"
+              },
+              {
+                "tick": 50,
+                "type": "wisp"
+              },
+              {
+                "tick": 55,
+                "type": "crawler"
+              },
+              {
+                "tick": 58,
+                "type": "wisp"
+              },
+              {
+                "tick": 66,
+                "type": "wisp"
+              },
+              {
+                "tick": 74,
+                "type": "wisp"
+              }
+            ]
+          ]
+        },
+        "causeway": {
+          "title": "Drowned Causeway",
+          "blurb": "Switchbacks over black water; tighter build space.",
+          "hp_mult": 1.12,
+          "speed_mult": 1.02,
+          "path": [
+            [
+              0,
+              7
+            ],
+            [
+              1,
+              7
+            ],
+            [
+              2,
+              7
+            ],
+            [
+              3,
+              7
+            ],
+            [
+              3,
+              6
+            ],
+            [
+              3,
+              5
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              3,
+              2
+            ],
+            [
+              4,
+              2
+            ],
+            [
+              5,
+              2
+            ],
+            [
+              6,
+              2
+            ],
+            [
+              6,
+              3
+            ],
+            [
+              6,
+              4
+            ],
+            [
+              6,
+              5
+            ],
+            [
+              6,
+              6
+            ],
+            [
+              7,
+              6
+            ],
+            [
+              8,
+              6
+            ],
+            [
+              9,
+              6
+            ],
+            [
+              9,
+              5
+            ],
+            [
+              9,
+              4
+            ],
+            [
+              9,
+              3
+            ],
+            [
+              9,
+              2
+            ],
+            [
+              9,
+              1
+            ],
+            [
+              10,
+              1
+            ],
+            [
+              11,
+              1
+            ],
+            [
+              12,
+              1
+            ],
+            [
+              13,
+              1
+            ],
+            [
+              14,
+              1
+            ],
+            [
+              15,
+              1
+            ]
+          ],
+          "waves": [
+            [
+              {
+                "tick": 0,
+                "type": "crawler"
+              },
+              {
+                "tick": 7,
+                "type": "crawler"
+              },
+              {
+                "tick": 14,
+                "type": "crawler"
+              },
+              {
+                "tick": 21,
+                "type": "crawler"
+              },
+              {
+                "tick": 22,
+                "type": "runner"
+              },
+              {
+                "tick": 28,
+                "type": "crawler"
+              },
+              {
+                "tick": 28,
+                "type": "runner"
+              },
+              {
+                "tick": 35,
+                "type": "crawler"
+              }
+            ],
+            [
+              {
+                "tick": 0,
+                "type": "crawler"
+              },
+              {
+                "tick": 7,
+                "type": "crawler"
+              },
+              {
+                "tick": 14,
+                "type": "crawler"
+              },
+              {
+                "tick": 21,
+                "type": "crawler"
+              },
+              {
+                "tick": 24,
+                "type": "runner"
+              },
+              {
+                "tick": 28,
+                "type": "crawler"
+              },
+              {
+                "tick": 30,
+                "type": "runner"
+              },
+              {
+                "tick": 35,
+                "type": "crawler"
+              },
+              {
+                "tick": 36,
+                "type": "runner"
+              },
+              {
+                "tick": 42,
+                "type": "crawler"
+              }
+            ],
+            [
+              {
+                "tick": 0,
+                "type": "runner"
+              },
+              {
+                "tick": 4,
+                "type": "runner"
+              },
+              {
+                "tick": 8,
+                "type": "runner"
+              },
+              {
+                "tick": 12,
+                "type": "runner"
+              },
+              {
+                "tick": 16,
+                "type": "runner"
+              },
+              {
+                "tick": 20,
+                "type": "runner"
+              },
+              {
+                "tick": 20,
+                "type": "crawler"
+              },
+              {
+                "tick": 27,
+                "type": "crawler"
+              },
+              {
+                "tick": 34,
+                "type": "crawler"
+              },
+              {
+                "tick": 41,
+                "type": "crawler"
+              },
+              {
+                "tick": 48,
+                "type": "crawler"
+              }
+            ],
+            [
+              {
+                "tick": 0,
+                "type": "crawler"
+              },
+              {
+                "tick": 6,
+                "type": "crawler"
+              },
+              {
+                "tick": 12,
+                "type": "crawler"
+              },
+              {
+                "tick": 18,
+                "type": "crawler"
+              },
+              {
+                "tick": 24,
+                "type": "crawler"
+              },
+              {
+                "tick": 24,
+                "type": "wisp"
+              },
+              {
+                "tick": 30,
+                "type": "crawler"
+              },
+              {
+                "tick": 32,
+                "type": "wisp"
+              },
+              {
+                "tick": 40,
+                "type": "wisp"
+              },
+              {
+                "tick": 48,
+                "type": "wisp"
+              }
+            ],
+            [
+              {
+                "tick": 0,
+                "type": "brute"
+              },
+              {
+                "tick": 10,
+                "type": "brute"
+              },
+              {
+                "tick": 20,
+                "type": "brute"
+              },
+              {
+                "tick": 22,
+                "type": "crawler"
+              },
+              {
+                "tick": 28,
+                "type": "crawler"
+              },
+              {
+                "tick": 34,
+                "type": "crawler"
+              },
+              {
+                "tick": 40,
+                "type": "crawler"
+              },
+              {
+                "tick": 46,
+                "type": "crawler"
+              },
+              {
+                "tick": 52,
+                "type": "crawler"
+              }
+            ],
+            [
+              {
+                "tick": 0,
+                "type": "runner"
+              },
+              {
+                "tick": 4,
+                "type": "runner"
+              },
+              {
+                "tick": 8,
+                "type": "runner"
+              },
+              {
+                "tick": 12,
+                "type": "runner"
+              },
+              {
+                "tick": 16,
+                "type": "runner"
+              },
+              {
+                "tick": 20,
+                "type": "runner"
+              },
+              {
+                "tick": 22,
+                "type": "wisp"
+              },
+              {
+                "tick": 24,
+                "type": "runner"
+              },
+              {
+                "tick": 29,
+                "type": "wisp"
+              },
+              {
+                "tick": 36,
+                "type": "wisp"
+              },
+              {
+                "tick": 43,
+                "type": "wisp"
+              },
+              {
+                "tick": 50,
+                "type": "wisp"
+              }
+            ],
+            [
+              {
+                "tick": 0,
+                "type": "splitter"
+              },
+              {
+                "tick": 9,
+                "type": "splitter"
+              },
+              {
+                "tick": 18,
+                "type": "splitter"
+              },
+              {
+                "tick": 26,
+                "type": "crawler"
+              },
+              {
+                "tick": 27,
+                "type": "splitter"
+              },
+              {
+                "tick": 31,
+                "type": "crawler"
+              },
+              {
+                "tick": 36,
+                "type": "crawler"
+              },
+              {
+                "tick": 41,
+                "type": "crawler"
+              },
+              {
+                "tick": 46,
+                "type": "crawler"
+              },
+              {
+                "tick": 51,
+                "type": "crawler"
+              },
+              {
+                "tick": 56,
+                "type": "crawler"
+              }
+            ],
+            [
+              {
+                "tick": 0,
+                "type": "brute"
+              },
+              {
+                "tick": 9,
+                "type": "brute"
+              },
+              {
+                "tick": 18,
+                "type": "brute"
+              },
+              {
+                "tick": 20,
+                "type": "wisp"
+              },
+              {
+                "tick": 27,
+                "type": "brute"
+              },
+              {
+                "tick": 27,
+                "type": "wisp"
+              },
+              {
+                "tick": 34,
+                "type": "wisp"
+              },
+              {
+                "tick": 41,
+                "type": "wisp"
+              },
+              {
+                "tick": 42,
+                "type": "runner"
+              },
+              {
+                "tick": 47,
+                "type": "runner"
+              },
+              {
+                "tick": 48,
+                "type": "wisp"
+              },
+              {
+                "tick": 52,
+                "type": "runner"
+              },
+              {
+                "tick": 57,
+                "type": "runner"
+              },
+              {
+                "tick": 62,
+                "type": "runner"
+              }
+            ],
+            [
+              {
+                "tick": 0,
+                "type": "splitter"
+              },
+              {
+                "tick": 8,
+                "type": "splitter"
+              },
+              {
+                "tick": 16,
+                "type": "splitter"
+              },
+              {
+                "tick": 24,
+                "type": "splitter"
+              },
+              {
+                "tick": 28,
+                "type": "runner"
+              },
+              {
+                "tick": 32,
+                "type": "splitter"
+              },
+              {
+                "tick": 32,
+                "type": "runner"
+              },
+              {
+                "tick": 36,
+                "type": "runner"
+              },
+              {
+                "tick": 40,
+                "type": "runner"
+              },
+              {
+                "tick": 44,
+                "type": "runner"
+              },
+              {
+                "tick": 48,
+                "type": "runner"
+              },
+              {
+                "tick": 52,
+                "type": "runner"
+              }
+            ],
+            [
+              {
+                "tick": 0,
+                "type": "brute"
+              },
+              {
+                "tick": 8,
+                "type": "brute"
+              },
+              {
+                "tick": 16,
+                "type": "brute"
+              },
+              {
+                "tick": 22,
+                "type": "wisp"
+              },
+              {
+                "tick": 24,
+                "type": "brute"
+              },
+              {
+                "tick": 28,
+                "type": "wisp"
+              },
+              {
+                "tick": 32,
+                "type": "brute"
+              },
+              {
+                "tick": 34,
+                "type": "wisp"
+              },
+              {
+                "tick": 40,
+                "type": "wisp"
+              },
+              {
+                "tick": 44,
+                "type": "crawler"
+              },
+              {
+                "tick": 46,
+                "type": "wisp"
+              },
+              {
+                "tick": 49,
+                "type": "crawler"
+              },
+              {
+                "tick": 52,
+                "type": "wisp"
+              },
+              {
+                "tick": 54,
+                "type": "crawler"
+              },
+              {
+                "tick": 59,
+                "type": "crawler"
+              },
+              {
+                "tick": 64,
+                "type": "crawler"
+              },
+              {
+                "tick": 69,
+                "type": "crawler"
+              },
+              {
+                "tick": 74,
+                "type": "crawler"
+              }
+            ],
+            [
+              {
+                "tick": 0,
+                "type": "splitter"
+              },
+              {
+                "tick": 7,
+                "type": "splitter"
+              },
+              {
+                "tick": 14,
+                "type": "splitter"
+              },
+              {
+                "tick": 21,
+                "type": "splitter"
+              },
+              {
+                "tick": 24,
+                "type": "brute"
+              },
+              {
+                "tick": 28,
+                "type": "splitter"
+              },
+              {
+                "tick": 33,
+                "type": "brute"
+              },
+              {
+                "tick": 35,
+                "type": "splitter"
+              },
+              {
+                "tick": 42,
+                "type": "brute"
+              },
+              {
+                "tick": 46,
+                "type": "runner"
+              },
+              {
+                "tick": 50,
+                "type": "runner"
+              },
+              {
+                "tick": 51,
+                "type": "brute"
+              },
+              {
+                "tick": 54,
+                "type": "runner"
+              },
+              {
+                "tick": 58,
+                "type": "runner"
+              },
+              {
+                "tick": 62,
+                "type": "runner"
+              },
+              {
+                "tick": 66,
+                "type": "runner"
+              },
+              {
+                "tick": 70,
+                "type": "runner"
+              }
+            ],
+            [
+              {
+                "tick": 0,
+                "type": "colossus"
+              },
+              {
+                "tick": 18,
+                "type": "crawler"
+              },
+              {
+                "tick": 24,
+                "type": "crawler"
+              },
+              {
+                "tick": 30,
+                "type": "crawler"
+              },
+              {
+                "tick": 36,
+                "type": "crawler"
+              },
+              {
+                "tick": 42,
+                "type": "crawler"
+              },
+              {
+                "tick": 46,
+                "type": "wisp"
+              },
+              {
+                "tick": 48,
+                "type": "crawler"
+              },
+              {
+                "tick": 53,
+                "type": "wisp"
+              },
+              {
+                "tick": 54,
+                "type": "crawler"
+              },
+              {
+                "tick": 60,
+                "type": "crawler"
+              },
+              {
+                "tick": 60,
+                "type": "wisp"
+              },
+              {
+                "tick": 67,
+                "type": "wisp"
+              },
+              {
+                "tick": 74,
+                "type": "wisp"
+              }
+            ]
+          ]
+        },
+        "longnight": {
+          "title": "The Long Night",
+          "blurb": "A long serpentine road and the hardest final wave.",
+          "hp_mult": 1.25,
+          "speed_mult": 1.05,
+          "path": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              4,
+              0
+            ],
+            [
+              4,
+              1
+            ],
+            [
+              4,
+              2
+            ],
+            [
+              4,
+              3
+            ],
+            [
+              4,
+              4
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              2,
+              4
+            ],
+            [
+              1,
+              4
+            ],
+            [
+              0,
+              4
+            ],
+            [
+              0,
+              5
+            ],
+            [
+              0,
+              6
+            ],
+            [
+              1,
+              6
+            ],
+            [
+              2,
+              6
+            ],
+            [
+              3,
+              6
+            ],
+            [
+              4,
+              6
+            ],
+            [
+              5,
+              6
+            ],
+            [
+              6,
+              6
+            ],
+            [
+              7,
+              6
+            ],
+            [
+              8,
+              6
+            ],
+            [
+              8,
+              5
+            ],
+            [
+              8,
+              4
+            ],
+            [
+              8,
+              3
+            ],
+            [
+              8,
+              2
+            ],
+            [
+              8,
+              1
+            ],
+            [
+              8,
+              0
+            ],
+            [
+              9,
+              0
+            ],
+            [
+              10,
+              0
+            ],
+            [
+              11,
+              0
+            ],
+            [
+              12,
+              0
+            ],
+            [
+              12,
+              1
+            ],
+            [
+              12,
+              2
+            ],
+            [
+              12,
+              3
+            ],
+            [
+              12,
+              4
+            ],
+            [
+              12,
+              5
+            ],
+            [
+              12,
+              6
+            ],
+            [
+              13,
+              6
+            ],
+            [
+              14,
+              6
+            ],
+            [
+              15,
+              6
+            ]
+          ],
+          "waves": [
+            [
+              {
+                "tick": 0,
+                "type": "crawler"
+              },
+              {
+                "tick": 7,
+                "type": "crawler"
+              },
+              {
+                "tick": 14,
+                "type": "crawler"
+              },
+              {
+                "tick": 21,
+                "type": "crawler"
+              },
+              {
+                "tick": 22,
+                "type": "runner"
+              },
+              {
+                "tick": 28,
+                "type": "crawler"
+              },
+              {
+                "tick": 28,
+                "type": "runner"
+              },
+              {
+                "tick": 35,
+                "type": "crawler"
+              }
+            ],
+            [
+              {
+                "tick": 0,
+                "type": "crawler"
+              },
+              {
+                "tick": 6,
+                "type": "crawler"
+              },
+              {
+                "tick": 12,
+                "type": "crawler"
+              },
+              {
+                "tick": 18,
+                "type": "crawler"
+              },
+              {
+                "tick": 22,
+                "type": "runner"
+              },
+              {
+                "tick": 24,
+                "type": "crawler"
+              },
+              {
+                "tick": 27,
+                "type": "runner"
+              },
+              {
+                "tick": 30,
+                "type": "crawler"
+              },
+              {
+                "tick": 32,
+                "type": "runner"
+              },
+              {
+                "tick": 36,
+                "type": "crawler"
+              },
+              {
+                "tick": 37,
+                "type": "runner"
+              },
+              {
+                "tick": 42,
+                "type": "crawler"
+              }
+            ],
+            [
+              {
+                "tick": 0,
+                "type": "runner"
+              },
+              {
+                "tick": 4,
+                "type": "runner"
+              },
+              {
+                "tick": 8,
+                "type": "runner"
+              },
+              {
+                "tick": 12,
+                "type": "runner"
+              },
+              {
+                "tick": 16,
+                "type": "runner"
+              },
+              {
+                "tick": 18,
+                "type": "crawler"
+              },
+              {
+                "tick": 20,
+                "type": "runner"
+              },
+              {
+                "tick": 24,
+                "type": "runner"
+              },
+              {
+                "tick": 25,
+                "type": "crawler"
+              },
+              {
+                "tick": 32,
+                "type": "crawler"
+              },
+              {
+                "tick": 39,
+                "type": "crawler"
+              },
+              {
+                "tick": 46,
+                "type": "crawler"
+              },
+              {
+                "tick": 53,
+                "type": "crawler"
+              }
+            ],
+            [
+              {
+                "tick": 0,
+                "type": "crawler"
+              },
+              {
+                "tick": 6,
+                "type": "crawler"
+              },
+              {
+                "tick": 12,
+                "type": "crawler"
+              },
+              {
+                "tick": 18,
+                "type": "crawler"
+              },
+              {
+                "tick": 22,
+                "type": "wisp"
+              },
+              {
+                "tick": 24,
+                "type": "crawler"
+              },
+              {
+                "tick": 29,
+                "type": "wisp"
+              },
+              {
+                "tick": 30,
+                "type": "crawler"
+              },
+              {
+                "tick": 36,
+                "type": "crawler"
+              },
+              {
+                "tick": 36,
+                "type": "wisp"
+              },
+              {
+                "tick": 43,
+                "type": "wisp"
+              },
+              {
+                "tick": 50,
+                "type": "wisp"
+              }
+            ],
+            [
+              {
+                "tick": 0,
+                "type": "brute"
+              },
+              {
+                "tick": 10,
+                "type": "brute"
+              },
+              {
+                "tick": 20,
+                "type": "brute"
+              },
+              {
+                "tick": 20,
+                "type": "crawler"
+              },
+              {
+                "tick": 25,
+                "type": "crawler"
+              },
+              {
+                "tick": 30,
+                "type": "crawler"
+              },
+              {
+                "tick": 35,
+                "type": "crawler"
+              },
+              {
+                "tick": 40,
+                "type": "crawler"
+              },
+              {
+                "tick": 45,
+                "type": "crawler"
+              },
+              {
+                "tick": 50,
+                "type": "crawler"
+              }
+            ],
+            [
+              {
+                "tick": 0,
+                "type": "runner"
+              },
+              {
+                "tick": 4,
+                "type": "runner"
+              },
+              {
+                "tick": 8,
+                "type": "runner"
+              },
+              {
+                "tick": 12,
+                "type": "runner"
+              },
+              {
+                "tick": 16,
+                "type": "runner"
+              },
+              {
+                "tick": 20,
+                "type": "runner"
+              },
+              {
+                "tick": 22,
+                "type": "wisp"
+              },
+              {
+                "tick": 24,
+                "type": "runner"
+              },
+              {
+                "tick": 28,
+                "type": "runner"
+              },
+              {
+                "tick": 28,
+                "type": "wisp"
+              },
+              {
+                "tick": 34,
+                "type": "wisp"
+              },
+              {
+                "tick": 40,
+                "type": "wisp"
+              },
+              {
+                "tick": 46,
+                "type": "wisp"
+              },
+              {
+                "tick": 52,
+                "type": "wisp"
+              }
+            ],
+            [
+              {
+                "tick": 0,
+                "type": "splitter"
+              },
+              {
+                "tick": 8,
+                "type": "splitter"
+              },
+              {
+                "tick": 16,
+                "type": "splitter"
+              },
+              {
+                "tick": 24,
+                "type": "splitter"
+              },
+              {
+                "tick": 24,
+                "type": "crawler"
+              },
+              {
+                "tick": 29,
+                "type": "crawler"
+              },
+              {
+                "tick": 32,
+                "type": "splitter"
+              },
+              {
+                "tick": 34,
+                "type": "crawler"
+              },
+              {
+                "tick": 39,
+                "type": "crawler"
+              },
+              {
+                "tick": 44,
+                "type": "crawler"
+              },
+              {
+                "tick": 49,
+                "type": "crawler"
+              },
+              {
+                "tick": 54,
+                "type": "crawler"
+              },
+              {
+                "tick": 59,
+                "type": "crawler"
+              }
+            ],
+            [
+              {
+                "tick": 0,
+                "type": "brute"
+              },
+              {
+                "tick": 8,
+                "type": "brute"
+              },
+              {
+                "tick": 16,
+                "type": "brute"
+              },
+              {
+                "tick": 18,
+                "type": "wisp"
+              },
+              {
+                "tick": 24,
+                "type": "brute"
+              },
+              {
+                "tick": 24,
+                "type": "wisp"
+              },
+              {
+                "tick": 30,
+                "type": "wisp"
+              },
+              {
+                "tick": 32,
+                "type": "brute"
+              },
+              {
+                "tick": 36,
+                "type": "wisp"
+              },
+              {
+                "tick": 40,
+                "type": "runner"
+              },
+              {
+                "tick": 42,
+                "type": "wisp"
+              },
+              {
+                "tick": 45,
+                "type": "runner"
+              },
+              {
+                "tick": 48,
+                "type": "wisp"
+              },
+              {
+                "tick": 50,
+                "type": "runner"
+              },
+              {
+                "tick": 55,
+                "type": "runner"
+              },
+              {
+                "tick": 60,
+                "type": "runner"
+              },
+              {
+                "tick": 65,
+                "type": "runner"
+              }
+            ],
+            [
+              {
+                "tick": 0,
+                "type": "splitter"
+              },
+              {
+                "tick": 7,
+                "type": "splitter"
+              },
+              {
+                "tick": 14,
+                "type": "splitter"
+              },
+              {
+                "tick": 21,
+                "type": "splitter"
+              },
+              {
+                "tick": 26,
+                "type": "runner"
+              },
+              {
+                "tick": 28,
+                "type": "splitter"
+              },
+              {
+                "tick": 30,
+                "type": "runner"
+              },
+              {
+                "tick": 34,
+                "type": "runner"
+              },
+              {
+                "tick": 35,
+                "type": "splitter"
+              },
+              {
+                "tick": 38,
+                "type": "runner"
+              },
+              {
+                "tick": 42,
+                "type": "runner"
+              },
+              {
+                "tick": 46,
+                "type": "runner"
+              },
+              {
+                "tick": 50,
+                "type": "runner"
+              },
+              {
+                "tick": 54,
+                "type": "runner"
+              }
+            ],
+            [
+              {
+                "tick": 0,
+                "type": "brute"
+              },
+              {
+                "tick": 7,
+                "type": "brute"
+              },
+              {
+                "tick": 14,
+                "type": "brute"
+              },
+              {
+                "tick": 20,
+                "type": "wisp"
+              },
+              {
+                "tick": 21,
+                "type": "brute"
+              },
+              {
+                "tick": 25,
+                "type": "wisp"
+              },
+              {
+                "tick": 28,
+                "type": "brute"
+              },
+              {
+                "tick": 30,
+                "type": "wisp"
+              },
+              {
+                "tick": 35,
+                "type": "brute"
+              },
+              {
+                "tick": 35,
+                "type": "wisp"
+              },
+              {
+                "tick": 40,
+                "type": "wisp"
+              },
+              {
+                "tick": 42,
+                "type": "crawler"
+              },
+              {
+                "tick": 45,
+                "type": "wisp"
+              },
+              {
+                "tick": 47,
+                "type": "crawler"
+              },
+              {
+                "tick": 50,
+                "type": "wisp"
+              },
+              {
+                "tick": 52,
+                "type": "crawler"
+              },
+              {
+                "tick": 57,
+                "type": "crawler"
+              },
+              {
+                "tick": 62,
+                "type": "crawler"
+              },
+              {
+                "tick": 67,
+                "type": "crawler"
+              },
+              {
+                "tick": 72,
+                "type": "crawler"
+              },
+              {
+                "tick": 77,
+                "type": "crawler"
+              }
+            ],
+            [
+              {
+                "tick": 0,
+                "type": "splitter"
+              },
+              {
+                "tick": 6,
+                "type": "splitter"
+              },
+              {
+                "tick": 12,
+                "type": "splitter"
+              },
+              {
+                "tick": 18,
+                "type": "splitter"
+              },
+              {
+                "tick": 22,
+                "type": "brute"
+              },
+              {
+                "tick": 24,
+                "type": "splitter"
+              },
+              {
+                "tick": 30,
+                "type": "splitter"
+              },
+              {
+                "tick": 30,
+                "type": "brute"
+              },
+              {
+                "tick": 36,
+                "type": "splitter"
+              },
+              {
+                "tick": 38,
+                "type": "brute"
+              },
+              {
+                "tick": 44,
+                "type": "runner"
+              },
+              {
+                "tick": 46,
+                "type": "brute"
+              },
+              {
+                "tick": 48,
+                "type": "runner"
+              },
+              {
+                "tick": 52,
+                "type": "runner"
+              },
+              {
+                "tick": 54,
+                "type": "brute"
+              },
+              {
+                "tick": 56,
+                "type": "runner"
+              },
+              {
+                "tick": 60,
+                "type": "runner"
+              },
+              {
+                "tick": 64,
+                "type": "runner"
+              },
+              {
+                "tick": 68,
+                "type": "runner"
+              },
+              {
+                "tick": 72,
+                "type": "runner"
+              }
+            ],
+            [
+              {
+                "tick": 0,
+                "type": "colossus"
+              },
+              {
+                "tick": 16,
+                "type": "crawler"
+              },
+              {
+                "tick": 21,
+                "type": "crawler"
+              },
+              {
+                "tick": 26,
+                "type": "crawler"
+              },
+              {
+                "tick": 31,
+                "type": "crawler"
+              },
+              {
+                "tick": 36,
+                "type": "crawler"
+              },
+              {
+                "tick": 41,
+                "type": "crawler"
+              },
+              {
+                "tick": 44,
+                "type": "wisp"
+              },
+              {
+                "tick": 46,
+                "type": "crawler"
+              },
+              {
+                "tick": 50,
+                "type": "wisp"
+              },
+              {
+                "tick": 51,
+                "type": "crawler"
+              },
+              {
+                "tick": 56,
+                "type": "crawler"
+              },
+              {
+                "tick": 56,
+                "type": "wisp"
+              },
+              {
+                "tick": 60,
+                "type": "brute"
+              },
+              {
+                "tick": 61,
+                "type": "crawler"
+              },
+              {
+                "tick": 62,
+                "type": "wisp"
+              },
+              {
+                "tick": 68,
+                "type": "wisp"
+              },
+              {
+                "tick": 70,
+                "type": "brute"
+              },
+              {
+                "tick": 74,
+                "type": "wisp"
+              }
+            ]
+          ]
+        }
+      },
+      "bugs": {
+        "slow_stacks_additive": false,
+        "splash_ignores_armor": false
+      }
+    },
+    "rules_hash": "cbe44a6bed13208bcb47c227bf7685775ef2364b9c6baa51448f429431cd2574",
+    "seed": 202,
+    "map_id": "causeway",
+    "map_title": "Drowned Causeway",
+    "tick_rate_hz": 10,
+    "frame_rate_hz": 10.0,
+    "frame_every_n_ticks": 1,
+    "canvas": {
+      "width": 1024,
+      "height": 576
+    },
+    "video": {
+      "file": "video.mp4",
+      "container": "mp4",
+      "codec": "libx264rgb",
+      "pix_fmt": "rgb24",
+      "lossless": true,
+      "fps": 10.0,
+      "frame_count": 1835,
+      "width": 1024,
+      "height": 576,
+      "duration_ms": 183500.0,
+      "bytes": 8976813,
+      "sha256": "6752626e283c11e83b56a046ef6c07d5df6c5098c488f9cf264b95c635d7b15d"
+    }
+  },
+  "player": {
+    "name": "CinderBot/1",
+    "strategy": "greedy-cover",
+    "kind": "deterministic automated player (same rules engine and command interface as the human front-end)"
+  },
+  "recording": {
+    "realtime": true,
+    "keyframe_every_n_ticks": 50,
+    "wall_duration_ms": 183340.5
+  },
+  "result": {
+    "outcome": "victory",
+    "finished": true,
+    "map_id": "causeway",
+    "map_title": "Drowned Causeway",
+    "difficulty": "hard",
+    "wave": 12,
+    "waves_total": 12,
+    "lives": 9,
+    "gold": 223,
+    "score": 264,
+    "kills": 173,
+    "ticks": 1834,
+    "duration_ms": 183400.0,
+    "wall_duration_ms": 183340.5,
+    "final_state_hash": "02a3c7181cbccfa7d9757db57734dbcf817556e6f13ad49ae8508795c0a9a589"
+  },
+  "alignment": {
+    "tick_rate_hz": 10,
+    "frame_rate_hz": 10.0,
+    "frame_every_n_ticks": 1,
+    "tick0": "initial_state(rules); inputs[0] has no commands; frame 0 is rendered from it",
+    "input_semantics": "inputs.jsonl tick t (t>=1) is the command list applied by step() to produce state[t], chosen from state[t-1]",
+    "state_hash": "sha256 of canonical JSON (sorted keys, no extra whitespace, UTF-8)",
+    "pixels_sha256": "sha256 of the RGB bytes of the 1024x576 frame",
+    "frame_rule": "frame t = render_frame(state[t], inputs[t], meta, rules); one frame per tick at 10 fps",
+    "video_rule": "video frame t decodes to exactly the RGB bytes whose sha256 is frames.jsonl[t].pixels_sha256 (lossless libx264rgb)",
+    "replay": "state[0] + inputs[1..N] -> state[N]; every state, event, frame hash and CSV row must agree",
+    "sim_event_types": [
+      "boss_enrage",
+      "build",
+      "command_rejected",
+      "defeat",
+      "kill",
+      "leak",
+      "next_wave",
+      "sell",
+      "slow",
+      "spawn",
+      "splash",
+      "split",
+      "strike",
+      "upgrade",
+      "victory",
+      "wave_clear",
+      "wave_start"
+    ]
+  },
+  "counts": {
+    "ticks": 1834,
+    "states": 1835,
+    "input_rows": 1835,
+    "frames": 1835,
+    "video_frames": 1835,
+    "keyframes": 38,
+    "events": 828,
+    "sim_events": 827,
+    "record_events": 1,
+    "builds": 17,
+    "upgrades": 6,
+    "sells": 0,
+    "strikes": 7,
+    "spawns": 176,
+    "kills": 173,
+    "leaks": 3,
+    "splashes": 162,
+    "slow_events": 230,
+    "boss_enrage_events": 1,
+    "wave_clear_events": 12,
+    "next_wave_events": 12,
+    "rejected_commands": 0,
+    "victories": 1,
+    "defeats": 0
+  },
+  "files": {
+    "inputs": "inputs.jsonl",
+    "states": "states.jsonl",
+    "events": "events.jsonl",
+    "frames_index": "frames.jsonl",
+    "trajectory_csv": "trajectory.csv",
+    "video": "video.mp4",
+    "keyframes_dir": "keyframes",
+    "manifest": "manifest.json"
+  },
+  "file_hashes": {
+    "inputs.jsonl": "f9eb45252d4148380fe10741b3cf49bd7805f9d39987acae33c4315707af8f9a",
+    "states.jsonl": "5d60e578378f55d2199b8aa4bbce9be4a3ff9902630834acbec17f1316928f10",
+    "events.jsonl": "db1574af5081de0e1ae78004733805a3972f0c065b42bea9db0d312b6e2011b2",
+    "frames.jsonl": "55f1172a2eae0eabf07ac1af67f83941ef97362f1d289612d68b8b7b08bffd22",
+    "trajectory.csv": "ab7b750143b8ee956bbf130c7fad536358600e8182d153be5e5ef253395dc238",
+    "video.mp4": "6752626e283c11e83b56a046ef6c07d5df6c5098c488f9cf264b95c635d7b15d"
+  }
+}

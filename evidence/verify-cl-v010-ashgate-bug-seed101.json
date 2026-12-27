@@ -1,0 +1,39 @@
+{
+  "trajectory": "data/trajectories/cl-v010-ashgate-bug-seed101",
+  "run_id": "cl-v010-ashgate-bug-seed101",
+  "ok": true,
+  "version": "0.1.0",
+  "map_id": "ashgate",
+  "difficulty": "hard",
+  "seed": 101,
+  "scenario": "ashgate:hard:seed101",
+  "errors": [],
+  "warnings": [],
+  "audit": {
+    "rules_flags": {
+      "slow_stacks_additive": true,
+      "splash_ignores_armor": true
+    },
+    "slow_events": 129,
+    "stacked_slow_events": 49,
+    "max_slow_pct_seen": 0.85,
+    "max_single_slow_rule": 0.45,
+    "splash_events": 132,
+    "splash_armor_hits": 131,
+    "splash_armor_ignoring_hits": 131,
+    "expected_defect_evidence": true
+  },
+  "checks": {
+    "ticks_replayed": 1518,
+    "bot_commands_matched": 1518,
+    "frames_rendered_and_matched": 1519,
+    "video_frames_checked": 1519,
+    "defect_audit_expected": true
+  },
+  "git": {
+    "commit": "a33e3c8f76d3461120b7ae58d73dc3956d225b7d",
+    "tag": "v0.1.0",
+    "dirty": false
+  },
+  "pass_policy": "Each trajectory is verified against the rules snapshot embedded in its own manifest. v0.2.0 sets slow_stacks_additive=false and splash_ignores_armor=false: any stacked-slow event or armor-ignoring splash hit is an error. v0.1.0 sets both flags true: those findings are expected defect evidence and are counted, not errors."
+}
