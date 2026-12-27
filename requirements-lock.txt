@@ -1,0 +1,3 @@
+# Locked recording/verification environment: Python 3.14.0, Windows 11
+# (10.0.26300 SP0), FFmpeg 8.0.1, Git 2.56.1.
+Pillow==12.1.1

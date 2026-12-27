@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+temp/
+*.tmp
+evidence/preview_*.png
+evidence/probe.*
+evidence/*.log.tmp
+diag_tmp.py
