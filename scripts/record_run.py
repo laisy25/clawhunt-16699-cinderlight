@@ -31,7 +31,7 @@ def build_parser():
     parser.add_argument("--map", default="ashgate")
     parser.add_argument("--difficulty", default="hard")
     parser.add_argument("--seed", type=int, required=True)
-    parser.add_argument("--game-version", default="0.1.0")
+    parser.add_argument("--game-version", default="0.2.0")
     parser.add_argument("--scenario", default=None)
     parser.add_argument("--out-root", default=str(ROOT / "data" / "trajectories"))
     parser.add_argument("--project-root", default=str(ROOT))

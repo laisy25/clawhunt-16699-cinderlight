@@ -19,7 +19,7 @@ import hashlib
 import json
 
 MASK64 = (1 << 64) - 1
-DEFAULT_VERSION = "0.1.0"
+DEFAULT_VERSION = "0.2.0"
 RENDERER = "renderer-1"
 
 SIM_EVENT_TYPES = frozenset({
@@ -300,13 +300,14 @@ def _make_rules(version: str, bugs: bool):
     }
 
 
-# v0.1.0 baseline: two known defects are active in this rule snapshot
-# (slow effects stack additively; mortar splash ignores armor).  They are kept
-# as rules data so a later version can replay and audit this baseline.
 RULESETS = {
+    "0.2.0": _make_rules("0.2.0", False),
+}
+# v0.1.0 rules are kept as data so tests and the verifier can audit the
+# historical defect reproduction without changing the current rule set.
+LEGACY_RULES = {
     "0.1.0": _make_rules("0.1.0", True),
 }
-LEGACY_RULES = {}
 
 
 def rules_for(version: str):
